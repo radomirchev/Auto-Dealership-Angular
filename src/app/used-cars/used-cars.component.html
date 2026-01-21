@@ -1,0 +1,542 @@
+<div class="row-layout used-cars-list-section">
+  <div class="column-layout used-cars-list-content">
+    <div class="column-layout used-cars-list-header">
+      <h3 class="content">
+        Browse Used Cars
+      </h3>
+      <p class="content">
+        Find the perfect pre-owned vehicle.
+      </p>
+    </div>
+    <div class="row-layout used-cars-main-content">
+      <div class="column-layout used-cars-filters">
+        <div class="column-layout used-cars-list-header">
+          <igx-list class="category-list">
+            <igx-list-item [isHeader]="true">Body Type</igx-list-item>
+            <igx-list-item [selected]="this.categoryListSelectedItem != null && this.categoryListSelectedItem === '1'" (click)="categoryListSelectedItem = '1'">
+              <span igxListLineTitle>Sedan</span>
+            </igx-list-item>
+            <igx-list-item [selected]="this.categoryListSelectedItem != null && this.categoryListSelectedItem === '2'" (click)="categoryListSelectedItem = '2'">
+              <span igxListLineTitle>SUV</span>
+            </igx-list-item>
+            <igx-list-item [selected]="this.categoryListSelectedItem != null && this.categoryListSelectedItem === '3'" (click)="categoryListSelectedItem = '3'">
+              <span igxListLineTitle>Combi</span>
+            </igx-list-item>
+            <igx-list-item [selected]="this.categoryListSelectedItem != null && this.categoryListSelectedItem === '4'" (click)="categoryListSelectedItem = '4'">
+              <span igxListLineTitle>Hatchback</span>
+            </igx-list-item>
+            <igx-list-item [selected]="this.categoryListSelectedItem != null && this.categoryListSelectedItem === '5'" (click)="categoryListSelectedItem = '5'">
+              <span igxListLineTitle>Coupe</span>
+            </igx-list-item>
+          </igx-list>
+          <a class="ig-typography__body-2 see-more-body-type">
+            See more
+          </a>
+        </div>
+        <igx-list class="category-list">
+          <igx-list-item [isHeader]="true">Price</igx-list-item>
+          <igx-list-item [selected]="this.priceRangeListSelectedItem != null && this.priceRangeListSelectedItem === '1'" (click)="priceRangeListSelectedItem = '1'">
+            <span igxListLineTitle>Under $10,000</span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.priceRangeListSelectedItem != null && this.priceRangeListSelectedItem === '2'" (click)="priceRangeListSelectedItem = '2'">
+            <span igxListLineTitle>$10,000 - $20,000</span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.priceRangeListSelectedItem != null && this.priceRangeListSelectedItem === '3'" (click)="priceRangeListSelectedItem = '3'">
+            <span igxListLineTitle>$20,000 - $30,000</span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.priceRangeListSelectedItem != null && this.priceRangeListSelectedItem === '4'" (click)="priceRangeListSelectedItem = '4'">
+            <span igxListLineTitle>Over $30,000</span>
+          </igx-list-item>
+        </igx-list>
+        <div class="column-layout used-cars-list-header">
+          <igx-list class="category-list">
+            <igx-list-item [isHeader]="true">Brand</igx-list-item>
+            <igx-list-item [selected]="this.brandListSelectedItem != null && this.brandListSelectedItem === '1'" (click)="brandListSelectedItem = '1'">
+              <span igxListLineTitle>Toyota</span>
+            </igx-list-item>
+            <igx-list-item [selected]="this.brandListSelectedItem != null && this.brandListSelectedItem === '2'" (click)="brandListSelectedItem = '2'">
+              <span igxListLineTitle>Honda</span>
+            </igx-list-item>
+            <igx-list-item [selected]="this.brandListSelectedItem != null && this.brandListSelectedItem === '3'" (click)="brandListSelectedItem = '3'">
+              <span igxListLineTitle>Ford</span>
+            </igx-list-item>
+            <igx-list-item [selected]="this.brandListSelectedItem != null && this.brandListSelectedItem === '4'" (click)="brandListSelectedItem = '4'">
+              <span igxListLineTitle>BMW</span>
+            </igx-list-item>
+          </igx-list>
+          <a class="ig-typography__body-2 see-more-body-type">
+            See more
+          </a>
+        </div>
+        <igx-list class="category-list">
+          <igx-list-item [isHeader]="true">Year</igx-list-item>
+          <igx-list-item [selected]="this.yearRangeListSelectedItem != null && this.yearRangeListSelectedItem === '1'" (click)="yearRangeListSelectedItem = '1'">
+            <span igxListLineTitle>2020+</span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.yearRangeListSelectedItem != null && this.yearRangeListSelectedItem === '2'" (click)="yearRangeListSelectedItem = '2'">
+            <span igxListLineTitle>2015-2019</span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.yearRangeListSelectedItem != null && this.yearRangeListSelectedItem === '3'" (click)="yearRangeListSelectedItem = '3'">
+            <span igxListLineTitle>2010-2014</span>
+          </igx-list-item>
+        </igx-list>
+      </div>
+      <div class="column-layout used-cars-right-content">
+        <div class="row-layout used-cars-sorting">
+          <p class="content">
+            Showing 1-12 of 250 results
+          </p>
+          <igx-select type="box" [(ngModel)]="value" class="sort-by-select">
+            <igx-select-item value="1">
+              Featured
+            </igx-select-item>
+            <igx-select-item value="2">
+              Recently added
+            </igx-select-item>
+            <igx-select-item value="3">
+              Price low to high
+            </igx-select-item>
+            <igx-select-item value="4">
+              Price high to low
+            </igx-select-item>
+            <label igxLabel>Sort by</label>
+          </igx-select>
+        </div>
+        <div class="row-layout used-car-cards">
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%2020337f81-8449-425f-8142-6e4c5cf2e1a9-1bcf2d00-fe3b-4abb-aac0-842db2ad76c4.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Toyota Camry
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Sedan
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <div class="row-layout used-car-1-rating">
+                  <igc-rating [(ngModel)]="ngModel" class="used-car-1-star-rating"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (150)
+                  </p>
+                </div>
+                <h6 class="content">
+                  €18,500
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="buy-used-car-1">
+                  <igx-icon>
+                    add_shopping_cart
+                  </igx-icon>
+                  <span>Add to cart</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%20b2b2ac11-8781-48f5-aecd-aaf7dffcfdca-090c82c4-ea53-4757-99a6-fb5cd5dfd8fd.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Ford Explorer
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                SUV
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <div class="row-layout used-car-1-rating">
+                  <igc-rating [(ngModel)]="ngModel1" class="used-car-1-star-rating"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (90)
+                  </p>
+                </div>
+                <h6 class="content">
+                  €25,999
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="buy-used-car-1">
+                  <igx-icon>
+                    add_shopping_cart
+                  </igx-icon>
+                  <span>Add to cart</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%20cf859b44-cd3f-4a2a-8d76-c8e437c3ad70-ee1900be-845f-47e8-beee-c66d723b38a6.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                BMW 3 Series Touring
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Combi
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <div class="row-layout used-car-1-rating">
+                  <igc-rating [(ngModel)]="ngModel2" class="used-car-1-star-rating"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (210)
+                  </p>
+                </div>
+                <h6 class="content">
+                  €32,000
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="buy-used-car-1">
+                  <igx-icon>
+                    add_shopping_cart
+                  </igx-icon>
+                  <span>Add to cart</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%20cee84e77-6192-429c-af25-e6369585f33a-35373fb5-a792-42c3-891a-89c35bd20ed7.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                VW Golf
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Hatchback
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <div class="row-layout used-car-1-rating">
+                  <igc-rating [(ngModel)]="ngModel3" class="used-car-1-star-rating"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (180)
+                  </p>
+                </div>
+                <h6 class="content">
+                  €15,000
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="buy-used-car-1">
+                  <igx-icon>
+                    add_shopping_cart
+                  </igx-icon>
+                  <span>Add to cart</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%20a57709b4-9fbe-4d95-aac2-7d1772f6dff6-541ae640-27ba-4427-a8ff-cccc857539c4.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Mercedes-Benz C-Class
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Sedan
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <div class="row-layout used-car-1-rating">
+                  <igc-rating [(ngModel)]="ngModel4" class="used-car-1-star-rating"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (200)
+                  </p>
+                </div>
+                <h6 class="content">
+                  €28,000
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="buy-used-car-1">
+                  <igx-icon>
+                    add_shopping_cart
+                  </igx-icon>
+                  <span>Add to cart</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%20dbee65f9-8ee5-4c54-98b4-d92395d5c105-67fbcc6a-ddc3-422e-a308-76ccf61b3c3c.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Audi A4 Avant
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Combi
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <div class="row-layout used-car-1-rating">
+                  <igc-rating [(ngModel)]="ngModel5" class="used-car-1-star-rating"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (130)
+                  </p>
+                </div>
+                <h6 class="content">
+                  €26,500
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="buy-used-car-1">
+                  <igx-icon>
+                    add_shopping_cart
+                  </igx-icon>
+                  <span>Add to cart</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%2061708a13-4ae2-4605-9790-fae21f7a1c8a-d9da4705-a8c5-480e-a521-635a00330d04.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Fiat 500
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                City Car
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <div class="row-layout used-car-1-rating">
+                  <igc-rating [(ngModel)]="ngModel6" class="used-car-1-star-rating"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (70)
+                  </p>
+                </div>
+                <h6 class="content">
+                  €9,000
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="buy-used-car-1">
+                  <igx-icon>
+                    add_shopping_cart
+                  </igx-icon>
+                  <span>Add to cart</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%20d547ec2f-6ccc-4cc2-b9a2-2e285ac3920b-4ecf91b9-d7b5-4e45-94d3-adb71f9179d9.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Nissan Navara
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Pickup
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <div class="row-layout used-car-1-rating">
+                  <igc-rating [(ngModel)]="ngModel7" class="used-car-1-star-rating"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (110)
+                  </p>
+                </div>
+                <h6 class="content">
+                  €22,000
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="buy-used-car-1">
+                  <igx-icon>
+                    add_shopping_cart
+                  </igx-icon>
+                  <span>Add to cart</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%2060944ceb-a5e4-4b45-8de7-cbfc5505cc03-05db1834-7dcf-4e02-9acf-0aec8d2bb238.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Tesla Model 3
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Electric Sedan
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <div class="row-layout used-car-1-rating">
+                  <igc-rating [(ngModel)]="ngModel8" class="used-car-1-star-rating"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (300)
+                  </p>
+                </div>
+                <h6 class="content">
+                  €38,000
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="buy-used-car-1">
+                  <igx-icon>
+                    add_shopping_cart
+                  </igx-icon>
+                  <span>Add to cart</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%20d922a320-9fe0-4353-862e-c329cbce5789-6dbb712d-b632-4a18-8239-6d0496d8bac6.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Porsche 911
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Coupe
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <div class="row-layout used-car-1-rating">
+                  <igc-rating [(ngModel)]="ngModel9" class="used-car-1-star-rating"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (250)
+                  </p>
+                </div>
+                <h6 class="content">
+                  €75,000
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="buy-used-car-1">
+                  <igx-icon>
+                    add_shopping_cart
+                  </igx-icon>
+                  <span>Add to cart</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%2064d0037f-44ad-4353-be2e-66f3e4f58716-0e8933d8-6a4f-445a-91cb-739501e1dd04.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Hyundai Kona
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Crossover
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <div class="row-layout used-car-1-rating">
+                  <igc-rating [(ngModel)]="ngModel10" class="used-car-1-star-rating"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (85)
+                  </p>
+                </div>
+                <h6 class="content">
+                  €16,000
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="buy-used-car-1">
+                  <igx-icon>
+                    add_shopping_cart
+                  </igx-icon>
+                  <span>Add to cart</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="used-car-1">
+            <igx-card-media height="200px" class="media-content">
+              <img src="/assets/Auto%20generated%20image%20for%20a16c73a1-3d1d-42b0-ba5f-cd5c179a4b07-7904b999-8621-413a-8e9b-9349fbf2a501.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Honda Odyssey
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Minivan
+              </h5>
+            </igx-card-header>
+            <igx-card-content class="body-content">
+              <div class="column-layout used-car-1-content">
+                <div class="row-layout used-car-1-rating">
+                  <igc-rating [(ngModel)]="ngModel11" class="used-car-1-star-rating"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (160)
+                  </p>
+                </div>
+                <h6 class="content">
+                  €20,000
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions class="actions-content">
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="buy-used-car-1">
+                  <igx-icon>
+                    add_shopping_cart
+                  </igx-icon>
+                  <span>Add to cart</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

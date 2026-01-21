@@ -1,0 +1,330 @@
+<igx-tabs tabAlignment="center" class="account-tabs">
+  <igx-tab-item [selected]="true" class="login-tab">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>Login</span>
+    </igx-tab-header>
+    <igx-tab-content class="row-layout tabs-item-content-08mgk">
+      <div class="row-layout login-form-container">
+        <div class="column-layout login-form-layout">
+          <h4 class="content">
+            Login
+          </h4>
+          <div class="column-layout login-inputs">
+            <igx-input-group type="border" class="login-email">
+              <input type="email" [(ngModel)]="value" required="true" igxInput #igxInput />
+              <label igxLabel>Email address</label>
+              @if (igxInput.validity.valueMissing) {
+                <igx-hint>This field is required</igx-hint>
+              }
+            </igx-input-group>
+            <igx-input-group type="border" class="login-email">
+              <input type="password" [(ngModel)]="value1" required="true" igxInput #igxInput1 />
+              <label igxLabel>Password</label>
+              @if (igxInput1.validity.valueMissing) {
+                <igx-hint>This field is required</igx-hint>
+              }
+            </igx-input-group>
+            <div class="row-layout remember-me-forgot">
+              <igx-checkbox labelPosition="after" [(ngModel)]="checked" class="remember-me">
+                Remember me
+              </igx-checkbox>
+              <a target="_blank" class="ig-typography__body-2 forgot-password-link">
+                Forgot your password?
+              </a>
+            </div>
+            <button igxButton="contained" type="button" class="sign-in-button">
+              Sign in
+            </button>
+          </div>
+          <div class="row-layout no-account-prompt">
+            <p class="ig-typography__body-2 content">
+              Don't have an account?
+            </p>
+            <a target="_blank" class="ig-typography__body-2 forgot-password-link">
+              Create new account
+            </a>
+          </div>
+        </div>
+      </div>
+    </igx-tab-content>
+  </igx-tab-item>
+  <igx-tab-item class="login-tab">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>Register</span>
+    </igx-tab-header>
+    <igx-tab-content class="row-layout tabs-item-content-08mgk">
+      <div class="row-layout login-form-container">
+        <div class="column-layout login-form-layout">
+          <div class="column-layout registration-header">
+            <h4 class="content">
+              Create Account
+            </h4>
+            <h6 class="content">
+              Join AutoPro to unlock exclusive features.
+            </h6>
+          </div>
+          <div class="column-layout login-inputs">
+            <igx-input-group type="border" class="login-email">
+              <input type="text" [(ngModel)]="value2" placeholder="Enter your full name" required="true" igxInput #igxInput2 />
+              <label igxLabel>Full Name</label>
+              @if (igxInput2.validity.valueMissing) {
+                <igx-hint>This field is required</igx-hint>
+              }
+            </igx-input-group>
+            <igx-input-group type="border" class="login-email">
+              <input type="email" [(ngModel)]="value3" placeholder="your.email@example.com" required="true" igxInput #igxInput3 />
+              <label igxLabel>Email address</label>
+              @if (igxInput3.validity.valueMissing) {
+                <igx-hint>This field is required</igx-hint>
+              }
+            </igx-input-group>
+            <igx-input-group type="border" class="login-email">
+              <input type="password" [(ngModel)]="value4" placeholder="Create a password" required="true" igxInput #igxInput4 />
+              <label igxLabel>Password</label>
+              @if (igxInput4.validity.valueMissing) {
+                <igx-hint>This field is required</igx-hint>
+              }
+            </igx-input-group>
+            <igx-input-group type="border" class="login-email">
+              <input type="password" [(ngModel)]="value5" placeholder="Confirm your password" required="true" igxInput #igxInput5 />
+              <label igxLabel>Password</label>
+              @if (igxInput5.validity.valueMissing) {
+                <igx-hint>This field is required</igx-hint>
+              }
+            </igx-input-group>
+            <button igxButton="contained" type="button" class="sign-in-button">
+              Create account
+            </button>
+          </div>
+          <div class="row-layout no-account-prompt">
+            <p class="ig-typography__body-2 content">
+              Already have an account?
+            </p>
+            <a target="_blank" class="ig-typography__body-2 forgot-password-link">
+              Sign in
+            </a>
+          </div>
+        </div>
+      </div>
+    </igx-tab-content>
+  </igx-tab-item>
+  <igx-tab-item class="login-tab">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>My Configurations</span>
+    </igx-tab-header>
+    <igx-tab-content class="row-layout tabs-item-content-08mgk">
+      <div class="column-layout my-configurations-content">
+        <h4 class="content">
+          Saved Car Configurations
+        </h4>
+        <p class="content">
+          Here you can find all your saved new car builds.
+        </p>
+        <igx-card class="saved-config-1">
+          <igx-card-media height="400px" class="media-content">
+            <img src="/assets/Auto%20generated%20image%20for%20ef2ed671-6004-4de8-ad14-79859db269e6-944491b1-6f85-4cd7-9290-f42ea107eca4.png" alt="" class="image" />
+          </igx-card-media>
+          <igx-card-header>
+            <h3 igxCardHeaderTitle>
+              Elegance Sedan
+            </h3>
+            <h5 igxCardHeaderSubtitle>
+              Sport Trim, Gasoline Auto
+            </h5>
+          </igx-card-header>
+          <igx-card-content class="body-content">
+            <div class="column-layout saved-config-1-details">
+              <p class="ig-typography__body-2 content">
+                Estimated Price: €45,000
+              </p>
+              <p class="ig-typography__caption content">
+                Saved: 2024-03-10
+              </p>
+            </div>
+          </igx-card-content>
+          <igx-card-actions class="actions-content">
+            <ng-container igxStart>
+              <button igxButton="flat" type="button" class="sign-in-button">
+                View Details
+              </button>
+            </ng-container>
+            <ng-container igxEnd></ng-container>
+          </igx-card-actions>
+        </igx-card>
+        <igx-card class="saved-config-1">
+          <igx-card-media height="400px" class="media-content">
+            <img src="/assets/Auto%20generated%20image%20for%203c6b19ed-76be-4ad0-9762-0803da71969e-2cb1510e-7f9c-46f6-abbd-4bbd2bafda18.png" alt="" class="image" />
+          </igx-card-media>
+          <igx-card-header>
+            <h3 igxCardHeaderTitle>
+              Adventurer SUV
+            </h3>
+            <h5 igxCardHeaderSubtitle>
+              Luxury Trim, Electric
+            </h5>
+          </igx-card-header>
+          <igx-card-content class="body-content">
+            <div class="column-layout saved-config-1-details">
+              <p class="ig-typography__body-2 content">
+                Estimated Price: €62,000
+              </p>
+              <p class="ig-typography__caption content">
+                Saved: 2024-03-12
+              </p>
+            </div>
+          </igx-card-content>
+          <igx-card-actions class="actions-content">
+            <ng-container igxStart>
+              <button igxButton="flat" type="button" class="sign-in-button">
+                View Details
+              </button>
+            </ng-container>
+            <ng-container igxEnd></ng-container>
+          </igx-card-actions>
+        </igx-card>
+      </div>
+    </igx-tab-content>
+  </igx-tab-item>
+  <igx-tab-item class="login-tab">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>My Filters</span>
+    </igx-tab-header>
+    <igx-tab-content class="row-layout tabs-item-content-08mgk">
+      <div class="column-layout my-configurations-content">
+        <h4 class="content">
+          Saved Search Filters
+        </h4>
+        <p class="content">
+          Quickly apply your favorite search criteria for used cars.
+        </p>
+        <igx-list class="saved-filters-list">
+          <igx-list-item [selected]="this.savedFiltersListSelectedItem != null && this.savedFiltersListSelectedItem === '0'" (click)="savedFiltersListSelectedItem = '0'">
+            <span igxListThumbnail>
+              <igx-avatar shape="circle" class="avatar">
+                <igx-icon>
+                  person
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>Sedans under €20k</span>
+            <span igxListLineSubTitle>Body Type: Sedan, Max Price: €20,000</span>
+            <span igxListAction>
+              <igx-icon class="icon">
+                star
+              </igx-icon>
+            </span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.savedFiltersListSelectedItem != null && this.savedFiltersListSelectedItem === '1'" (click)="savedFiltersListSelectedItem = '1'">
+            <span igxListThumbnail>
+              <igx-avatar shape="circle" class="avatar">
+                <igx-icon>
+                  person
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>Electric SUVs</span>
+            <span igxListLineSubTitle>Body Type: SUV, Fuel: Electric</span>
+            <span igxListAction>
+              <igx-icon class="icon">
+                star
+              </igx-icon>
+            </span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.savedFiltersListSelectedItem != null && this.savedFiltersListSelectedItem === '2'" (click)="savedFiltersListSelectedItem = '2'">
+            <span igxListThumbnail>
+              <igx-avatar shape="circle" class="avatar">
+                <igx-icon>
+                  person
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>All BMW Models</span>
+            <span igxListLineSubTitle>Brand: BMW</span>
+            <span igxListAction>
+              <igx-icon class="icon">
+                star
+              </igx-icon>
+            </span>
+          </igx-list-item>
+        </igx-list>
+      </div>
+    </igx-tab-content>
+  </igx-tab-item>
+  <igx-tab-item class="login-tab">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>My Orders</span>
+    </igx-tab-header>
+    <igx-tab-content class="row-layout tabs-item-content-08mgk">
+      <div class="column-layout my-configurations-content">
+        <h4 class="content">
+          Your Orders
+        </h4>
+        <p class="content">
+          Track the status of your new and used car orders.
+        </p>
+        <igx-card class="saved-config-1">
+          <igx-card-header>
+            <h3 igxCardHeaderTitle>
+              Order #AP2024001
+            </h3>
+            <h5 igxCardHeaderSubtitle>
+              Elegance Sedan (New)
+            </h5>
+          </igx-card-header>
+          <igx-card-content class="body-content">
+            <div class="column-layout saved-config-1-details">
+              <p class="ig-typography__body-2 content">
+                Status: In Progress
+              </p>
+              <p class="ig-typography__caption content">
+                Ordered: 2024-03-10
+              </p>
+              <p class="ig-typography__caption content">
+                Est. Delivery: 2024-04-20
+              </p>
+            </div>
+          </igx-card-content>
+          <igx-card-actions class="actions-content">
+            <ng-container igxStart>
+              <button igxButton="flat" type="button" class="sign-in-button">
+                View Details
+              </button>
+            </ng-container>
+            <ng-container igxEnd></ng-container>
+          </igx-card-actions>
+        </igx-card>
+        <igx-card class="saved-config-1">
+          <igx-card-header>
+            <h3 igxCardHeaderTitle>
+              Order #AP2024002
+            </h3>
+            <h5 igxCardHeaderSubtitle>
+              Ford Explorer (Used)
+            </h5>
+          </igx-card-header>
+          <igx-card-content class="body-content">
+            <div class="column-layout saved-config-1-details">
+              <p class="ig-typography__body-2 content">
+                Status: Completed
+              </p>
+              <p class="ig-typography__caption content">
+                Ordered: 2024-02-28
+              </p>
+              <p class="ig-typography__caption content">
+                Delivered: 2024-03-05
+              </p>
+            </div>
+          </igx-card-content>
+          <igx-card-actions class="actions-content">
+            <ng-container igxStart>
+              <button igxButton="flat" type="button" class="sign-in-button">
+                View Details
+              </button>
+            </ng-container>
+            <ng-container igxEnd></ng-container>
+          </igx-card-actions>
+        </igx-card>
+      </div>
+    </igx-tab-content>
+  </igx-tab-item>
+</igx-tabs>

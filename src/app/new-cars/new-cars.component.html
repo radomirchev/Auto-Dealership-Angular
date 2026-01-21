@@ -1,0 +1,226 @@
+<h3 class="content">
+  Build Your New Car
+</h3>
+<igx-stepper [contentTop]="true" titlePosition="bottom" [linear]="true" class="car-configurator">
+  <igx-step [isValid]="false">
+    <div igxStepContent class="column-layout step-content">
+      <div class="column-layout model-selection">
+        <p class="content">
+          Choose your preferred car model.
+        </p>
+        <igx-radio-group alignment="vertical" [(ngModel)]="value" class="user-input">
+          <igx-radio [value]="sedan" required="true">
+            Sedan (e.g., 'Elegance')
+          </igx-radio>
+          <igx-radio [value]="suv">
+            SUV (e.g., 'Adventurer')
+          </igx-radio>
+          <igx-radio [value]="combi">
+            Combi (e.g., 'Voyager')
+          </igx-radio>
+        </igx-radio-group>
+      </div>
+    </div>
+    <p igxStepTitle>Model</p>
+  </igx-step>
+  <igx-step [isValid]="false">
+    <div igxStepContent class="column-layout step-content">
+      <div class="column-layout model-selection">
+        <p class="content">
+          Select your desired trim level.
+        </p>
+        <igx-select type="box" [(ngModel)]="value1" class="trim-select">
+          <igx-select-item value="standard">
+            Standard
+          </igx-select-item>
+          <igx-select-item value="sport">
+            Sport
+          </igx-select-item>
+          <igx-select-item value="luxury">
+            Luxury
+          </igx-select-item>
+          <label igxLabel>Select Trim</label>
+        </igx-select>
+      </div>
+    </div>
+    <p igxStepTitle>Trim</p>
+  </igx-step>
+  <igx-step [isValid]="false">
+    <div igxStepContent class="column-layout step-content">
+      <div class="column-layout model-selection">
+        <p class="content">
+          Choose your engine and transmission.
+        </p>
+        <igx-radio-group [(ngModel)]="value2" class="user-input">
+          <igx-radio [value]="gasoline" required="true">
+            Gasoline
+          </igx-radio>
+          <igx-radio [value]="diesel">
+            Diesel
+          </igx-radio>
+          <igx-radio [value]="hybrid">
+            Hybrid
+          </igx-radio>
+          <igx-radio [value]="electric">
+            Electric
+          </igx-radio>
+        </igx-radio-group>
+        <igx-select type="box" [(ngModel)]="value3" class="trim-select">
+          <igx-select-item value="auto">
+            Automatic
+          </igx-select-item>
+          <igx-select-item value="manual">
+            Manual
+          </igx-select-item>
+          <label igxLabel>Transmission</label>
+        </igx-select>
+      </div>
+    </div>
+    <p igxStepTitle>Powertrain</p>
+  </igx-step>
+  <igx-step [isValid]="false">
+    <div igxStepContent class="column-layout step-content">
+      <div class="column-layout model-selection">
+        <p class="content">
+          Customize your car's exterior.
+        </p>
+        <igx-select type="box" [(ngModel)]="value4" class="trim-select">
+          <igx-select-item value="silver">
+            Metallic Silver
+          </igx-select-item>
+          <igx-select-item value="black">
+            Deep Black
+          </igx-select-item>
+          <igx-select-item value="red">
+            Vibrant Red
+          </igx-select-item>
+          <label igxLabel>Color</label>
+        </igx-select>
+        <igx-checkbox labelPosition="after" [(ngModel)]="checked" class="user-input">
+          Sport Wheels Package
+        </igx-checkbox>
+      </div>
+    </div>
+    <p igxStepTitle>Exterior</p>
+  </igx-step>
+  <igx-step [isValid]="false">
+    <div igxStepContent class="column-layout step-content">
+      <div class="column-layout model-selection">
+        <p class="content">
+          Add optional accessories.
+        </p>
+        <igx-checkbox labelPosition="after" [(ngModel)]="checked1" class="user-input">
+          Roof Rack
+        </igx-checkbox>
+        <igx-checkbox labelPosition="after" [(ngModel)]="checked2" class="user-input">
+          Premium Sound System
+        </igx-checkbox>
+        <igx-checkbox labelPosition="after" [(ngModel)]="checked3" class="user-input">
+          Advanced Navigation
+        </igx-checkbox>
+      </div>
+    </div>
+    <p igxStepTitle>Accessories</p>
+  </igx-step>
+  <igx-step [isValid]="false">
+    <div igxStepContent class="column-layout step-content">
+      <div class="column-layout model-selection">
+        <h4 class="content">
+          Your Custom Car Order
+        </h4>
+        <p class="content">
+          Review your selections:
+        </p>
+        <igx-list class="summary-list">
+          <igx-list-item [selected]="this.summaryListSelectedItem != null && this.summaryListSelectedItem === '0'" (click)="summaryListSelectedItem = '0'">
+            <span igxListThumbnail>
+              <igx-avatar shape="circle" class="avatar">
+                <igx-icon>
+                  person
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>Model: Sedan</span>
+            <span igxListLineSubTitle>Subtitle...</span>
+            <span igxListAction>
+              <igx-icon class="icon">
+                star
+              </igx-icon>
+            </span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.summaryListSelectedItem != null && this.summaryListSelectedItem === '1'" (click)="summaryListSelectedItem = '1'">
+            <span igxListThumbnail>
+              <igx-avatar shape="circle" class="avatar">
+                <igx-icon>
+                  person
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>Trim: Sport</span>
+            <span igxListLineSubTitle>Subtitle...</span>
+            <span igxListAction>
+              <igx-icon class="icon">
+                star
+              </igx-icon>
+            </span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.summaryListSelectedItem != null && this.summaryListSelectedItem === '2'" (click)="summaryListSelectedItem = '2'">
+            <span igxListThumbnail>
+              <igx-avatar shape="circle" class="avatar">
+                <igx-icon>
+                  person
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>Powertrain: Gasoline, Automatic</span>
+            <span igxListLineSubTitle>Subtitle...</span>
+            <span igxListAction>
+              <igx-icon class="icon">
+                star
+              </igx-icon>
+            </span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.summaryListSelectedItem != null && this.summaryListSelectedItem === '3'" (click)="summaryListSelectedItem = '3'">
+            <span igxListThumbnail>
+              <igx-avatar shape="circle" class="avatar">
+                <igx-icon>
+                  person
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>Exterior: Metallic Silver, Sport Wheels</span>
+            <span igxListLineSubTitle>Subtitle...</span>
+            <span igxListAction>
+              <igx-icon class="icon">
+                star
+              </igx-icon>
+            </span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.summaryListSelectedItem != null && this.summaryListSelectedItem === '4'" (click)="summaryListSelectedItem = '4'">
+            <span igxListThumbnail>
+              <igx-avatar shape="circle" class="avatar">
+                <igx-icon>
+                  person
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>Accessories: Roof Rack, Premium Sound</span>
+            <span igxListLineSubTitle>Subtitle...</span>
+            <span igxListAction>
+              <igx-icon class="icon">
+                star
+              </igx-icon>
+            </span>
+          </igx-list-item>
+        </igx-list>
+        <h5 class="content">
+          Estimated Price: $45,000
+        </h5>
+        <button igxButton="contained" type="button" class="place-order-button">
+          Place Order
+        </button>
+      </div>
+    </div>
+    <p igxStepTitle>Summary</p>
+  </igx-step>
+</igx-stepper>

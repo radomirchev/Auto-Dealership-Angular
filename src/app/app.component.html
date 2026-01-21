@@ -1,0 +1,46 @@
+<igx-navbar class="main-navigation-bar">
+  <igx-navbar-title class="navbar-content">
+    <div class="row-layout app-title-layout">
+      <igx-icon class="app-icon">
+        directions_car
+      </igx-icon>
+      <h6 class="app-title">
+        AutoPro Dealership
+      </h6>
+    </div>
+    <button igxButton="flat" type="button" [routerLink]="[`/new-cars`]" class="new-cars-nav-button">
+      New Cars
+    </button>
+    <button igxButton="flat" type="button" [routerLink]="[`/used-cars`]" class="new-cars-nav-button">
+      Used Cars
+    </button>
+    <button igxButton="flat" type="button" [routerLink]="[`/account`]" class="new-cars-nav-button">
+      Account
+    </button>
+  </igx-navbar-title>
+  <button igxIconButton="flat" class="search-button">
+    <igx-icon class="icon">
+      search
+    </igx-icon>
+  </button>
+  <div class="row-layout language-switcher">
+    <button igxIconButton="flat" class="english-flag">
+      <igx-icon class="icon">
+        flag_us
+      </igx-icon>
+    </button>
+    <button igxIconButton="flat" class="english-flag">
+      <igx-icon class="icon">
+        flag_de
+      </igx-icon>
+    </button>
+    <button igxIconButton="flat" class="english-flag">
+      <igx-icon class="icon">
+        flag_bg
+      </igx-icon>
+    </button>
+  </div>
+</igx-navbar>
+<div class="page-container">
+  <router-outlet></router-outlet>
+</div>
