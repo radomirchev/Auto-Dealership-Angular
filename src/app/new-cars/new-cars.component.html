@@ -9,13 +9,13 @@
           Choose your preferred car model.
         </p>
         <igx-radio-group alignment="vertical" [(ngModel)]="value" class="user-input">
-          <igx-radio [value]="sedan" required="true">
+          <igx-radio [value]="'sedan'" required="true">
             Sedan (e.g., 'Elegance')
           </igx-radio>
-          <igx-radio [value]="suv">
+          <igx-radio [value]="'suv'">
             SUV (e.g., 'Adventurer')
           </igx-radio>
-          <igx-radio [value]="combi">
+          <igx-radio [value]="'combi'">
             Combi (e.g., 'Voyager')
           </igx-radio>
         </igx-radio-group>
@@ -52,16 +52,16 @@
           Choose your engine and transmission.
         </p>
         <igx-radio-group [(ngModel)]="value2" class="user-input">
-          <igx-radio [value]="gasoline" required="true">
+          <igx-radio [value]="'gasoline'" required="true">
             Gasoline
           </igx-radio>
-          <igx-radio [value]="diesel">
+          <igx-radio [value]="'diesel'">
             Diesel
           </igx-radio>
-          <igx-radio [value]="hybrid">
+          <igx-radio [value]="'hybrid'">
             Hybrid
           </igx-radio>
-          <igx-radio [value]="electric">
+          <igx-radio [value]="'electric'">
             Electric
           </igx-radio>
         </igx-radio-group>
